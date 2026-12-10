@@ -2,8 +2,8 @@ pipeline {
     agent { label 'agent-1'}
      
     tools {
-        maven 'maven3.9'
-        jdk 'jdk17'
+        maven 'maven 3.9.2'
+        jdk 'java 17'
     }
 
     stages {
