@@ -39,6 +39,7 @@ target/
 
 # Logs
 *.log
+*.mvn
 
 # IDE files
 .idea/
